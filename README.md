@@ -1,16 +1,13 @@
-## Hi there 👋
+# أهلاً بكم في بيت الحب 🌹
 
-<!--
-**Abdallah6066/Abdallah6066** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+مدونة **بيت الحب** — نصائح زوجية وعلاقات بلغة بسيطة وقريبة من القلب، للزوج والزوجة والزوجين معاً: كيف تحافظوا على الحب بعد الزواج، وتتجنبوا الخلافات، وتبنوا بيتاً هادئاً وسعيداً.
 
-Here are some ideas to get you started:
+🔗 **زوروا المدونة:** https://beithob.blogspot.com/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## مقالات مختارة من بيت الحب
+- [كان رومانسي أيام الخطوبة وبطل بعد الجواز؟](https://beithob.blogspot.com/2026/12/blog-post_61.html)
+- [زوجي ما بيقول كلام حلو أبداً](https://beithob.blogspot.com/2026/12/blog-post_923.html)
+- [نشر صور حياتكم على السوشيال ميديا: متعة ولا خطر على جوازكم؟](https://beithob.blogspot.com/2026/12/blog-post_786.html)
+- [زوجي مدمن شغل: البيت محتاجك مش بس محتاج فلوسك](https://beithob.blogspot.com/2026/12/blog-post_471.html)
+- [زوجي بيقارنني بأمه: مقارنة بتوجع](https://beithob.blogspot.com/2026/12/blog-post_214.html)
+- [مصاريف العيد والمناسبات من غير ما تتحول لخناقة](https://beithob.blogspot.com/2026/12/blog-post_548.html)
